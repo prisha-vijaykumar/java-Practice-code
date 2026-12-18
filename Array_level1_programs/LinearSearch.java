@@ -1,3 +1,5 @@
+package Array_level1_programs;
+
 import java.util.Scanner;
 
 class LinearSearch {
