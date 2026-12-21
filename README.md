@@ -48,7 +48,7 @@ This repository contains my daily Java practice programs, coding exercises, and 
 
 ## Author
 
-**Prisha**
+**Prisha V**
 
 AI & Data Science Student | Aspiring Software Development Engineer (SDE)
 
